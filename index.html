@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta
+    name="description"
+    content="Sabor & Brasa: restaurante com pratos especiais, ambiente acolhedor e atendimento rápido pelo WhatsApp."
+  />
+  <title>Sabor & Brasa | Restaurante</title>
+
+  <link rel="stylesheet" href="style.css" />
+
+  <!-- Ícones -->
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+  />
+</head>
+<body>
+
+  <!-- Cabeçalho -->
+  <header class="header">
+    <div class="container nav">
+      <h1 class="logo">Sabor & Brasa</h1>
+
+      <nav>
+        <ul class="nav-links">
+          <li><a href="#inicio">Início</a></li>
+          <li><a href="#sobre">Sobre</a></li>
+          <li><a href="#cardapio">Cardápio</a></li>
+          <li><a href="#depoimentos">Depoimentos</a></li>
+          <li><a href="#contato">Contato</a></li>
+        </ul>
+      </nav>
+
+      <button class="menu-toggle" id="menu-toggle" aria-label="Abrir menu">
+        <i class="fa-solid fa-bars"></i>
+      </button>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero" id="inicio">
+    <div class="container hero-content reveal">
+      <div class="hero-text">
+        <span class="tag">Experiência gastronômica especial</span>
+        <h2>Sabores incríveis em um ambiente acolhedor</h2>
+        <p>
+          Descubra pratos preparados com ingredientes selecionados,
+          apresentação impecável e muito sabor para transformar cada refeição
+          em um momento especial.
+        </p>
+        <div class="hero-buttons">
+          <a href="#cardapio" class="btn">Ver Cardápio</a>
+          <a href="#contato" class="btn btn-outline">Reservar Mesa</a>
+        </div>
+      </div>
+
+      <div class="hero-image">
+        <img
+          src="https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=900&q=80"
+          alt="Prato sofisticado servido no restaurante"
+        />
+      </div>
+    </div>
+  </section>
+
+  <!-- Sobre -->
+  <section class="about section" id="sobre">
+    <div class="container reveal">
+      <div class="section-title">
+        <h2>Sobre o Restaurante</h2>
+        <p>
+          O Sabor & Brasa combina tradição, qualidade e um toque moderno em
+          cada prato servido.
+        </p>
+      </div>
+
+      <div class="about-content">
+        <div class="about-text">
+          <p>
+            Nosso restaurante foi criado para oferecer uma experiência única,
+            unindo receitas especiais, ambiente sofisticado e atendimento de
+            excelência.
+          </p>
+          <p>
+            Trabalhamos com ingredientes frescos e selecionados para garantir
+            sabor, qualidade e uma apresentação que encanta do começo ao fim.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Cardápio -->
+  <section class="menu section" id="cardapio">
+    <div class="container reveal">
+      <div class="section-title">
+        <h2>Nosso Cardápio</h2>
+        <p>Alguns dos pratos favoritos dos nossos clientes.</p>
+      </div>
+
+      <div class="menu-grid">
+        <div class="menu-card">
+          <img
+            src="https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=800&q=80"
+            alt="Pizza artesanal"
+          />
+          <div class="menu-info">
+            <h3>Pizza Artesanal</h3>
+            <p>R$ 49,90</p>
+          </div>
+        </div>
+
+        <div class="menu-card">
+          <img
+            src="https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=800&q=80"
+            alt="Bife grelhado premium"
+          />
+          <div class="menu-info">
+            <h3>Bife Grelhado Premium</h3>
+            <p>R$ 68,90</p>
+          </div>
+        </div>
+
+        <div class="menu-card">
+          <img
+            src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?auto=format&fit=crop&w=800&q=80"
+            alt="Hambúrguer gourmet"
+          />
+          <div class="menu-info">
+            <h3>Hambúrguer Gourmet</h3>
+            <p>R$ 37,90</p>
+          </div>
+        </div>
+
+        <div class="menu-card">
+          <img
+            src="https://images.unsplash.com/photo-1529042410759-befb1204b468?auto=format&fit=crop&w=800&q=80"
+            alt="Massa italiana"
+          />
+          <div class="menu-info">
+            <h3>Massa Italiana</h3>
+            <p>R$ 44,90</p>
+          </div>
+        </div>
+
+        <div class="menu-card">
+          <img
+            src="https://images.unsplash.com/photo-1467003909585-2f8a72700288?auto=format&fit=crop&w=800&q=80"
+            alt="Salmão grelhado"
+          />
+          <div class="menu-info">
+            <h3>Salmão Grelhado</h3>
+            <p>R$ 72,90</p>
+          </div>
+        </div>
+
+        <div class="menu-card">
+          <img
+            src="https://images.unsplash.com/photo-1514326640560-7d063ef2aed5?auto=format&fit=crop&w=800&q=80"
+            alt="Sobremesa especial"
+          />
+          <div class="menu-info">
+            <h3>Sobremesa da Casa</h3>
+            <p>R$ 24,90</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Depoimentos -->
+  <section class="testimonials section" id="depoimentos">
+    <div class="container reveal">
+      <div class="section-title">
+        <h2>O que nossos clientes dizem</h2>
+        <p>Quem prova, volta.</p>
+      </div>
+
+      <div class="testimonials-grid">
+        <div class="testimonial-card">
+          <p>
+            “Comida maravilhosa, ambiente muito bonito e atendimento excelente.
+            Uma das melhores experiências que já tive.”
+          </p>
+          <h4>Mariana S.</h4>
+        </div>
+
+        <div class="testimonial-card">
+          <p>
+            “Os pratos são muito bem servidos e o sabor é impressionante.
+            Recomendo para jantar em família.”
+          </p>
+          <h4>Carlos R.</h4>
+        </div>
+
+        <div class="testimonial-card">
+          <p>
+            “Lugar elegante, organizado e com um cardápio incrível. O pedido
+            chegou rápido e muito bem feito.”
+          </p>
+          <h4>Fernanda L.</h4>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WhatsApp -->
+  <section class="whatsapp section">
+    <div class="container whatsapp-box reveal">
+      <h2>Faça seu pedido agora mesmo</h2>
+      <p>Atendimento rápido e prático pelo WhatsApp.</p>
+      <a
+        href="https://wa.me/5500000000000?text=Olá,%20quero%20fazer%20um%20pedido!"
+        target="_blank"
+        class="btn whatsapp-btn"
+      >
+        <i class="fa-brands fa-whatsapp"></i> Pedir pelo WhatsApp
+      </a>
+    </div>
+  </section>
+
+  <!-- Contato -->
+  <section class="contact section" id="contato">
+    <div class="container reveal">
+      <div class="section-title">
+        <h2>Contato</h2>
+        <p>Entre em contato ou venha nos visitar.</p>
+      </div>
+
+      <div class="contact-grid">
+        <div class="contact-card">
+          <i class="fa-solid fa-location-dot contact-icon"></i>
+          <h3>Endereço</h3>
+          <p>Rua Exemplo, 123 - Centro</p>
+        </div>
+
+        <div class="contact-card">
+          <i class="fa-solid fa-phone contact-icon"></i>
+          <h3>Telefone</h3>
+          <p>(69) 99999-9999</p>
+        </div>
+
+        <div class="contact-card">
+          <i class="fa-solid fa-envelope contact-icon"></i>
+          <h3>E-mail</h3>
+          <p>contato@saborebrasa.com</p>
+        </div>
+
+        <div class="contact-card">
+          <i class="fa-solid fa-clock contact-icon"></i>
+          <h3>Horário</h3>
+          <p>Segunda a Domingo - 18h às 23h</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Rodapé -->
+  <footer class="footer">
+    <div class="container footer-content">
+      <p>© 2026 Sabor & Brasa. Todos os direitos reservados.</p>
+
+      <div class="social-links">
+        <a href="#"><i class="fa-brands fa-instagram"></i> Instagram</a>
+        <a href="#"><i class="fa-brands fa-facebook-f"></i> Facebook</a>
+        <a href="#"><i class="fa-brands fa-tiktok"></i> TikTok</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Botão flutuante do WhatsApp -->
+  <a
+    href="https://wa.me/5500000000000?text=Olá,%20quero%20fazer%20um%20pedido!"
+    target="_blank"
+    class="whatsapp-float"
+    aria-label="Falar no WhatsApp"
+  >
+    <i class="fa-brands fa-whatsapp"></i>
+  </a>
+
+  <script src="script.js"></script>
+</body>
+</html>
